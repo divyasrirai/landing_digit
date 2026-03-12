@@ -27,7 +27,7 @@ const PlacementHero: React.FC = () => {
           {/* Badge */}
           <div className="inline-block px-4 py-1.5 rounded-full border border-white/20 bg-white/10 backdrop-blur-sm">
             <span className="text-white text-xs md:text-sm font-bold tracking-widest uppercase">
-              Class of 2026 Recruitment
+              Class of 2026 Recruitment!! Heelo
             </span>
           </div>
 
