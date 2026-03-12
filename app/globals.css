@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+:root {
+  /* Background & Text */
+  --background: #000000;          /* Pure Black */
+  --foreground: #ffffff;          /* White for headings */
+  --body-text-color: #9ca3af;     /* Gray for general text */
+
+  /* Primary Brand Colors (From Logo) */
+  --brand-orange: #e27300;        /* Orange Accent */
+  --brand-cyan: #00afef;          /* Cyan/Blue Accent */
+  --brand-navy: #0a192f;          /* Deep Navy */
+  
+  /* --- Infographic Colors (From Image) --- */
+  --infographic-pink: #bd1a53;
+  --infographic-orange: #f5954a;
+  --infographic-green: #8dc63f;
+  --infographic-blue: #66b6e4;
+  /* --------------------------------------- */
+
+  /* Layout Specifics */
+  --footer-bg: #0a192f;           /* Deep Navy Footer */
+  --footer-text-color: #ffffff;
+}
+
+@theme inline {
+  /* Brand Accents */
+  --color-primary: var(--brand-orange);
+  --color-secondary: var(--brand-cyan);
+  --color-navy: var(--brand-navy);
+  
+  /* Infographic Colors Mapping */
+  --color-web-pink: var(--infographic-pink);
+  --color-web-orange: var(--infographic-orange);
+  --color-web-green: var(--infographic-green);
+  --color-web-blue: var(--infographic-blue);
+
+  /* Functional Mapping */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-body-text: var(--body-text-color);
+  
+  /* Footer */
+  --color-footer-bg: var(--footer-bg);
+  --color-footer-text: var(--footer-text-color);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--body-text-color);
+  font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--foreground);
+}
